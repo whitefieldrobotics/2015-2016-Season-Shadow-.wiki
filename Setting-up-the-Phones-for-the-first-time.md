@@ -13,5 +13,7 @@
     * Go into the wifi settings and turn on the wifi radio.
     * Click on any remembered wifi networks and hit forget.
     * Now you should Restart the phones by holding down the power button and selecting restart phone.
-  * Once restarted you now need to go to the wifi direct settings by doing the following.    
+  * Once restarted you now need to go to the wifi direct settings by doing the following.
+    * got to your wifi settings.
+    * in the bottom right corner hit the three little dots and hit wifi direct.
   
