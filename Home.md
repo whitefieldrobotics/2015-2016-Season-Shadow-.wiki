@@ -14,4 +14,6 @@
     * https://github.com/whitefieldrobotics/Programmers/wiki/Wiring-Basics
   * FTC Driver Station App Tips
     * https://github.com/whitefieldrobotics/Programmers/wiki/FTC-Driver-Station-App-Tips
+  * FTC Robot Controller App Tips
+    
 ### The End
