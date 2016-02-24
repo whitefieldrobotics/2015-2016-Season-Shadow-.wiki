@@ -4,4 +4,5 @@
   * Getting started with Android Studio 
     * https://github.com/whitefieldrobotics/Programmers/wiki/Getting-started-with-Android-studio
   * How to set up the Phones for the first Time
+    * https://github.com/whitefieldrobotics/Programmers/wiki/Setting-up-the-Phones-for-the-first-time
   * Troubleshooting
