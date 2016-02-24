@@ -1,8 +1,11 @@
 # Home Page for Programmers Wiki!
-* this Wiki was created to help with some basics needed to know to become a robocat programmer!
+##  this Wiki was created to help with some basics needed to know how to become a robocat programmer!
 * Index:
   * Getting started with Android Studio 
     * https://github.com/whitefieldrobotics/Programmers/wiki/Getting-started-with-Android-studio
   * How to set up the Phones for the first Time
     * https://github.com/whitefieldrobotics/Programmers/wiki/Setting-up-the-Phones-for-the-first-time
   * Troubleshooting
+    * https://github.com/whitefieldrobotics/Programmers/wiki/Troubleshooting
+
+### The End
