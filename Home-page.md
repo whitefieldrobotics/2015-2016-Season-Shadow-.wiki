@@ -8,5 +8,7 @@
     * https://github.com/whitefieldrobotics/Programmers/wiki/Setting-up-the-Phones-for-the-first-time
   * Troubleshooting
     * https://github.com/whitefieldrobotics/Programmers/wiki/Troubleshooting
+  * Basic Phone Operations
+    * https://github.com/whitefieldrobotics/Programmers/wiki/Basic-Phone-Operations
 
 ### The End
