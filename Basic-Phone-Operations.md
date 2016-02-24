@@ -3,8 +3,7 @@
 * Turning on developer mode
   * Go to your setting and scroll down until you see About Phone(tap it)
   * Tap on Build number until developer mode is on (it might take up to 10 taps to turn it on) 
-* Clean Wifi Direct paring.
-  *(Do this to both phones)
+* Clean Wifi Direct paring. (Do this to both phones)
   * To do this you must first go to your wifi settings.
   * When you are there forget any wifi networks you are connected to.
   * Go to the wifi direct settings and forget all the remembered groups.
