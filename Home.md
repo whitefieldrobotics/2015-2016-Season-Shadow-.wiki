@@ -12,4 +12,6 @@
     * https://github.com/whitefieldrobotics/Programmers/wiki/Basic-Phone-Operations
   * Wiring Basics
     * https://github.com/whitefieldrobotics/Programmers/wiki/Wiring-Basics
+  * FTC Driver Station App Tips
+    * https://github.com/whitefieldrobotics/Programmers/wiki/FTC-Driver-Station-App-Tips
 ### The End
